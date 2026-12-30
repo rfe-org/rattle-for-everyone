@@ -1,1 +1,5 @@
 assets/rattle-compiler
+target/
+rfe-submission/
+*.tar.gz
+*.key

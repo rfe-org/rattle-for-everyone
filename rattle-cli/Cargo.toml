@@ -5,10 +5,16 @@ edition = "2021"
 description = "Unified standalone CLI for Rattle for Everyone (RFE)"
 
 [dependencies]
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+base64 = "0.22"
+serde_json = "1"
+flate2 = "1"
+tar = "0.4"
 clap = { version = "4.5", features = ["derive"] }
 serde = { version = "1.0", features = ["derive"] }
-serde_json = "1.0"
 sha2 = "0.10"
 hex = "0.4"
 anyhow = "1.0"
 dirs = "5.0"
+rand = "0.10.5"
+ureq = "3.6.1"
