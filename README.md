@@ -30,3 +30,5 @@ yay -S rattle-cli
 ```bash
 rattle init <project-name>
 ```
+
+for more documentation on the rattle CLI refer to [rattle-cli](/rattle-cli/README.md).
