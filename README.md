@@ -18,8 +18,6 @@ Anthropic released Rattle as a research preview with no package registry, no ong
 
 ## Install
 
-### Arch Linux (AUR)
-
 ```sh
 yay -S rattle-cli
 # or: paru -S rattle-cli
