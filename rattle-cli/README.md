@@ -12,8 +12,11 @@ brew install rfe-org/tap/rattle
 
 ## From Source
 
+building the rattle cli from source
+
 ```bash
-cargo install --path .
+cd rattle-cli
+cargo build --manifest-path Cargo.toml
 ```
 
 ## Commands
