@@ -32,7 +32,7 @@ rattle -h
 Downloads a package from the registry, verifies its Ed25519 certificate signature and SHA-256 tarball hash locally, and unpacks it to ~/.cache/rattle/packages/<pkg>-<version>/.
 
 ```bash
-rattle install <pkg> --registry [https://rfe-index.pages.dev/](https://rfe-index.pages.dev/)
+rattle install <pkg> --registry https://rfe-index.pages.dev/
 ```
 
 ### verify
