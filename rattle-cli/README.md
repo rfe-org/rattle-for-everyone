@@ -21,6 +21,12 @@ cargo build --manifest-path Cargo.toml
 
 ## Commands
 
+### help
+
+```bash
+rattle -h
+```
+
 ### install
 
 Downloads a package from the registry, verifies its Ed25519 certificate signature and SHA-256 tarball hash locally, and unpacks it to ~/.cache/rattle/packages/<pkg>-<version>/.
