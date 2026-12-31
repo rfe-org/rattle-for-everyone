@@ -18,14 +18,17 @@ Anthropic released Rattle as a research preview with no package registry, no ong
 
 ## Install
 
-### Arch Linux (AUR)
+Inorder to install RFE you will need homebrew for linux. After installing homebrew run:
 
 ```sh
-yay -S rattle-cli
-# or: paru -S rattle-cli
+brew install rfe-org/tap/rattle
 ```
 
+to install.
+
 ### Init new project
+
+To intitalize a new rattle project run:
 
 ```bash
 rattle init <project-name>

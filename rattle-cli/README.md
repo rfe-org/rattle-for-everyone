@@ -6,10 +6,8 @@ Command-line client for installing, verifying, and registering packages against 
 
 ## Install
 
-### Arch Linux (AUR)
-
 ```sh
-yay -S rattle-cli
+brew install rfe-org/tap/rattle
 ```
 
 ## From Source
